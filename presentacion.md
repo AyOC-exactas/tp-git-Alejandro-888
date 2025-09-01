@@ -1,6 +1,6 @@
 # Presentación
-Hola! Mi nombre es [COMPLETAR].
+Hola! Mi nombre es Alejandro Sosa.
 
-En mi tiempo libre me gusta...
+En mi tiempo libre me gusta leer, mirar peliculas y series e ir al gimnasio.
 
-Mi instrucción favorita del manual de intel es...
+Mi instrucción favorita del manual de intel es MUL.
